@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafePay Gram Admin Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <main class="shell">
+    <section id="login-panel" class="card">
+      <h1>Admin Login</h1>
+      <p>Access protected analytics for fraud trends and district-level filtering.</p>
+      <label for="username">Username</label>
+      <input id="username" type="text" autocomplete="username" />
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="current-password" />
+      <button id="login-btn" type="button">Login</button>
+      <p id="login-status" class="status"></p>
+    </section>
+
+    <section id="dashboard" class="hidden">
+      <header class="dash-top card">
+        <div>
+          <h2>Fraud Analytics Dashboard</h2>
+          <p>Protected admin data. Filters update all charts.</p>
+        </div>
+        <button id="logout-btn" type="button">Logout</button>
+      </header>
+
+      <section class="filters card">
+        <div>
+          <label for="days-filter">Days</label>
+          <select id="days-filter">
+            <option value="7">Last 7 days</option>
+            <option value="30" selected>Last 30 days</option>
+            <option value="90">Last 90 days</option>
+          </select>
+        </div>
+        <div>
+          <label for="state-filter">State</label>
+          <select id="state-filter">
+            <option value="">All States</option>
+          </select>
+        </div>
+        <div>
+          <label for="district-filter">District</label>
+          <select id="district-filter">
+            <option value="">All Districts</option>
+          </select>
+        </div>
+        <button id="apply-filters" type="button">Apply Filters</button>
+      </section>
+
+      <section class="stats-grid">
+        <article class="metric card">
+          <h3>Total Events</h3>
+          <p id="total-events">0</p>
+        </article>
+        <article class="metric card">
+          <h3>High Risk</h3>
+          <p id="high-risk">0</p>
+        </article>
+        <article class="metric card">
+          <h3>Medium Risk</h3>
+          <p id="medium-risk">0</p>
+        </article>
+        <article class="metric card">
+          <h3>Low Risk</h3>
+          <p id="low-risk">0</p>
+        </article>
+      </section>
+
+      <section class="chart-grid">
+        <article class="card chart-card">
+          <h3>Risk Distribution</h3>
+          <canvas id="risk-chart"></canvas>
+        </article>
+        <article class="card chart-card">
+          <h3>Top Districts</h3>
+          <canvas id="district-chart"></canvas>
+        </article>
+        <article class="card chart-card full-width">
+          <h3>Daily Incident Trend</h3>
+          <canvas id="trend-chart"></canvas>
+        </article>
+      </section>
+
+      <section class="ops-grid">
+        <article class="card">
+          <h3>Model Metrics</h3>
+          <p>Evaluate precision, recall, F1, and confusion matrix on current trained dataset.</p>
+          <div class="row-actions">
+            <button id="refresh-metrics" type="button">Refresh Metrics</button>
+            <button id="retrain-model" type="button">Retrain Model</button>
+          </div>
+          <pre id="metrics-output" class="mono"></pre>
+        </article>
+
+        <article class="card">
+          <h3>Upload Labeled Training Rows</h3>
+          <p>Paste JSON array format: [{"text":"message","label":"scam|safe"}]</p>
+          <textarea id="training-json" rows="8" placeholder='[{"text":"Share OTP now","label":"scam"}]'></textarea>
+          <div class="row-actions">
+            <button id="upload-training" type="button">Upload Training Data</button>
+          </div>
+          <p id="training-status" class="status"></p>
+        </article>
+
+        <article class="card full-width">
+          <h3>Auth Audit Logs</h3>
+          <div class="row-actions">
+            <button id="refresh-audit" type="button">Refresh Audit Logs</button>
+          </div>
+          <div class="audit-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Time</th>
+                  <th>IP</th>
+                  <th>Username</th>
+                  <th>Status</th>
+                  <th>Lock Until</th>
+                </tr>
+              </thead>
+              <tbody id="audit-body"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

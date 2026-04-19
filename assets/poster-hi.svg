@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1700" viewBox="0 0 1200 1700" role="img" aria-labelledby="title desc">
+  <title id="title">SafePay Gram Hindi Fraud Alert Poster</title>
+  <desc id="desc">Hindi awareness poster with fraud warnings and shopkeeper safety rules.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff2da"/>
+      <stop offset="100%" stop-color="#ffd7b5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1700" fill="url(#bg)"/>
+  <rect x="55" y="55" width="1090" height="1590" rx="36" fill="#fffdf8" stroke="#c76b2c" stroke-width="8"/>
+  <text x="600" y="170" text-anchor="middle" font-family="Nirmala UI, Arial, sans-serif" font-size="66" font-weight="700" fill="#9a2c15">सेफपे ग्राम</text>
+  <text x="600" y="230" text-anchor="middle" font-family="Nirmala UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#1d2733">डिजिटल धोखाधड़ी से अपनी दुकान बचाएं</text>
+
+  <text x="120" y="340" font-family="Nirmala UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#d94829">आम धोखे</text>
+  <text x="130" y="410" font-family="Nirmala UI, Arial, sans-serif" font-size="34" fill="#1d2733">1. फेक UPI भुगतान स्क्रीनशॉट</text>
+  <text x="130" y="468" font-family="Nirmala UI, Arial, sans-serif" font-size="34" fill="#1d2733">2. पैसे लेने के नाम पर QR स्कैन ट्रिक</text>
+  <text x="130" y="526" font-family="Nirmala UI, Arial, sans-serif" font-size="34" fill="#1d2733">3. बैंक बनकर OTP/PIN मांगने वाली कॉल</text>
+
+  <text x="120" y="660" font-family="Nirmala UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#0e7c58">सुरक्षा नियम</text>
+  <text x="130" y="730" font-family="Nirmala UI, Arial, sans-serif" font-size="34" fill="#1d2733">1. भुगतान हमेशा अपने ऐप में जांचें</text>
+  <text x="130" y="788" font-family="Nirmala UI, Arial, sans-serif" font-size="34" fill="#1d2733">2. QR स्कैन का मतलब पैसा भेजना होता है</text>
+  <text x="130" y="846" font-family="Nirmala UI, Arial, sans-serif" font-size="34" fill="#1d2733">3. OTP, PIN या रिमोट एक्सेस कभी साझा न करें</text>
+  <text x="130" y="904" font-family="Nirmala UI, Arial, sans-serif" font-size="34" fill="#1d2733">4. संदिग्ध कॉल तुरंत ब्लॉक और रिपोर्ट करें</text>
+
+  <rect x="120" y="1000" width="960" height="330" rx="24" fill="#fff2df" stroke="#d2a06f" stroke-width="4"/>
+  <text x="600" y="1080" text-anchor="middle" font-family="Nirmala UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#9a2c15">दैनिक दुकान संकल्प</text>
+  <text x="600" y="1150" text-anchor="middle" font-family="Nirmala UI, Arial, sans-serif" font-size="34" fill="#1d2733">मैं स्क्रीनशॉट पर भरोसा नहीं करूंगा।</text>
+  <text x="600" y="1210" text-anchor="middle" font-family="Nirmala UI, Arial, sans-serif" font-size="34" fill="#1d2733">मैं सामान देने से पहले भुगतान जांचूंगा।</text>
+  <text x="600" y="1270" text-anchor="middle" font-family="Nirmala UI, Arial, sans-serif" font-size="34" fill="#1d2733">मैं OTP, PIN और फोन एक्सेस सुरक्षित रखूंगा।</text>
+
+  <text x="600" y="1470" text-anchor="middle" font-family="Nirmala UI, Arial, sans-serif" font-size="38" font-weight="700" fill="#1d2733">बचत बचाएं। भरोसा बचाएं। डिजिटल भारत को मजबूत बनाएं।</text>
+</svg>
